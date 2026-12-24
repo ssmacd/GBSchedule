@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T15:44:22Z",
+  "fetchedAt": "2026-12-24T20:52:55Z",
   "bookingWindowHours": 74,
   "dateRange": {
     "start": "2026-12-24",
@@ -296,8 +296,8 @@
           "Helen"
         ],
         "capacity": 22,
-        "booked": 15,
-        "spotsLeft": 7,
+        "booked": 20,
+        "spotsLeft": 2,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -342,8 +342,8 @@
           "Helen"
         ],
         "capacity": 18,
-        "booked": 9,
-        "spotsLeft": 9,
+        "booked": 13,
+        "spotsLeft": 5,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -365,8 +365,8 @@
           "Helen"
         ],
         "capacity": 18,
-        "booked": 5,
-        "spotsLeft": 13,
+        "booked": 10,
+        "spotsLeft": 8,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -388,8 +388,8 @@
           "Helen"
         ],
         "capacity": 15,
-        "booked": 3,
-        "spotsLeft": 12,
+        "booked": 5,
+        "spotsLeft": 10,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -411,8 +411,8 @@
           "Danny"
         ],
         "capacity": 16,
-        "booked": 8,
-        "spotsLeft": 8,
+        "booked": 15,
+        "spotsLeft": 1,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -434,8 +434,8 @@
           "Yoko"
         ],
         "capacity": 18,
-        "booked": 0,
-        "spotsLeft": 18,
+        "booked": 1,
+        "spotsLeft": 17,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -503,8 +503,8 @@
           "Florin"
         ],
         "capacity": 30,
-        "booked": 3,
-        "spotsLeft": 27,
+        "booked": 4,
+        "spotsLeft": 26,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -526,8 +526,8 @@
           "Isabella"
         ],
         "capacity": 15,
-        "booked": 6,
-        "spotsLeft": 9,
+        "booked": 8,
+        "spotsLeft": 7,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -549,8 +549,8 @@
           "Richard Lee"
         ],
         "capacity": 20,
-        "booked": 6,
-        "spotsLeft": 14,
+        "booked": 8,
+        "spotsLeft": 12,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -572,8 +572,8 @@
           "Malakai"
         ],
         "capacity": 18,
-        "booked": 2,
-        "spotsLeft": 16,
+        "booked": 4,
+        "spotsLeft": 14,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -618,11 +618,11 @@
           "Remy"
         ],
         "capacity": 16,
-        "booked": 15,
-        "spotsLeft": 1,
+        "booked": 16,
+        "spotsLeft": 0,
         "waitingList": 0,
         "maxWaitingList": 0,
-        "availability": "available",
+        "availability": "full",
         "bookableFrom": "2026-12-24T07:45:00+00:00",
         "bookableUntil": null
       },
@@ -641,8 +641,8 @@
           "Diego"
         ],
         "capacity": 18,
-        "booked": 0,
-        "spotsLeft": 18,
+        "booked": 1,
+        "spotsLeft": 17,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -664,8 +664,8 @@
           "Remy"
         ],
         "capacity": 16,
-        "booked": 13,
-        "spotsLeft": 3,
+        "booked": 15,
+        "spotsLeft": 1,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -687,8 +687,8 @@
           "Remy"
         ],
         "capacity": 16,
-        "booked": 7,
-        "spotsLeft": 9,
+        "booked": 10,
+        "spotsLeft": 6,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -733,8 +733,8 @@
           "Firas"
         ],
         "capacity": 16,
-        "booked": 6,
-        "spotsLeft": 10,
+        "booked": 8,
+        "spotsLeft": 8,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -779,12 +779,35 @@
           "Frederika"
         ],
         "capacity": 16,
-        "booked": 15,
-        "spotsLeft": 1,
+        "booked": 16,
+        "spotsLeft": 0,
+        "waitingList": 0,
+        "maxWaitingList": 0,
+        "availability": "full",
+        "bookableFrom": "2026-12-24T08:00:00+00:00",
+        "bookableUntil": null
+      },
+      {
+        "slotId": 1702967891,
+        "classId": 1274095200,
+        "className": "Bike & Beats",
+        "category": "Ride",
+        "description": "Bike & Beats is the class to make spin everyone\u2019s thing, with playlists to get you pumped, and climbs, sprints and jumps to seriously crank your cardio training up a gear. Whether you\u2019re more used to pushing pedals or pounding the dancefloor, you\u2019ll soon find your rhythm at this multicoloured mash up.",
+        "duration": 45,
+        "startDateTime": "2026-12-27T11:00:00+00:00",
+        "endDateTime": "2026-12-27T11:45:00+00:00",
+        "location": "Gymbox Westfield Stratford",
+        "locationId": 1312522220,
+        "instructors": [
+          "Danny"
+        ],
+        "capacity": 28,
+        "booked": 19,
+        "spotsLeft": 9,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
-        "bookableFrom": "2026-12-24T08:00:00+00:00",
+        "bookableFrom": "2026-12-24T09:00:00+00:00",
         "bookableUntil": null
       },
       {
@@ -807,29 +830,6 @@
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "full",
-        "bookableFrom": "2026-12-24T09:00:00+00:00",
-        "bookableUntil": null
-      },
-      {
-        "slotId": 1702967891,
-        "classId": 1274095200,
-        "className": "Bike & Beats",
-        "category": "Ride",
-        "description": "Bike & Beats is the class to make spin everyone\u2019s thing, with playlists to get you pumped, and climbs, sprints and jumps to seriously crank your cardio training up a gear. Whether you\u2019re more used to pushing pedals or pounding the dancefloor, you\u2019ll soon find your rhythm at this multicoloured mash up.",
-        "duration": 45,
-        "startDateTime": "2026-12-27T11:00:00+00:00",
-        "endDateTime": "2026-12-27T11:45:00+00:00",
-        "location": "Gymbox Westfield Stratford",
-        "locationId": 1312522220,
-        "instructors": [
-          "Danny"
-        ],
-        "capacity": 28,
-        "booked": 11,
-        "spotsLeft": 17,
-        "waitingList": 0,
-        "maxWaitingList": 0,
-        "availability": "available",
         "bookableFrom": "2026-12-24T09:00:00+00:00",
         "bookableUntil": null
       }
@@ -1112,29 +1112,6 @@
         "bookableUntil": null
       },
       {
-        "slotId": 1384225963,
-        "classId": 1372015542,
-        "className": "Reformer PILAT3S - Align",
-        "category": "PILAT3S",
-        "description": "New to Reformer Pilates? ALIGN is a slower paced class where you\u2019ll get to grips with the reformer and master the moves, we\u2019re talking twists, open-rotations, and lengthening flows designed to loosen you up and tune you in. Ideal if you\u2019re tight, tense, or just need to reset and realign. \nPlease arrive on time. We allow a 2-minute grace period after the class start time, but late entry may not be permitted after this. Don't forget your grip socks, these are mandatory.",
-        "duration": 60,
-        "startDateTime": "2026-12-28T12:00:00+00:00",
-        "endDateTime": "2026-12-28T13:00:00+00:00",
-        "location": "Gymbox Farringdon",
-        "locationId": 1312510090,
-        "instructors": [
-          "Hattie"
-        ],
-        "capacity": 16,
-        "booked": 0,
-        "spotsLeft": 16,
-        "waitingList": 0,
-        "maxWaitingList": 0,
-        "availability": "available",
-        "bookableFrom": "2026-12-25T10:00:00+00:00",
-        "bookableUntil": null
-      },
-      {
         "slotId": 1653917936,
         "classId": 1274018393,
         "className": "Brazilian Jiu-Jitsu \u2013 No-Gi",
@@ -1151,6 +1128,29 @@
         "capacity": 18,
         "booked": 0,
         "spotsLeft": 18,
+        "waitingList": 0,
+        "maxWaitingList": 0,
+        "availability": "available",
+        "bookableFrom": "2026-12-25T10:00:00+00:00",
+        "bookableUntil": null
+      },
+      {
+        "slotId": 1384225963,
+        "classId": 1372015542,
+        "className": "Reformer PILAT3S - Align",
+        "category": "PILAT3S",
+        "description": "New to Reformer Pilates? ALIGN is a slower paced class where you\u2019ll get to grips with the reformer and master the moves, we\u2019re talking twists, open-rotations, and lengthening flows designed to loosen you up and tune you in. Ideal if you\u2019re tight, tense, or just need to reset and realign. \nPlease arrive on time. We allow a 2-minute grace period after the class start time, but late entry may not be permitted after this. Don't forget your grip socks, these are mandatory.",
+        "duration": 60,
+        "startDateTime": "2026-12-28T12:00:00+00:00",
+        "endDateTime": "2026-12-28T13:00:00+00:00",
+        "location": "Gymbox Farringdon",
+        "locationId": 1312510090,
+        "instructors": [
+          "Hattie"
+        ],
+        "capacity": 16,
+        "booked": 0,
+        "spotsLeft": 16,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -1503,29 +1503,6 @@
         "bookableUntil": null
       },
       {
-        "slotId": 1500183153,
-        "classId": 1274010757,
-        "className": "Vinyasa Flow Yoga",
-        "category": "Holistic",
-        "description": "Smooth as silk. Chill as you like. Vinyasa flow is your secret oasis of order amongst the chaos of modern life. Knock the frenzy down a few notches by channelling your energies into a dynamic flow that builds strength, improves flexibility and restores sanity one delicious breath at a time.",
-        "duration": 45,
-        "startDateTime": "2026-12-28T07:30:00+00:00",
-        "endDateTime": "2026-12-28T08:15:00+00:00",
-        "location": "Gymbox Westfield London",
-        "locationId": 1312530570,
-        "instructors": [
-          "Pippa"
-        ],
-        "capacity": 14,
-        "booked": 0,
-        "spotsLeft": 14,
-        "waitingList": 0,
-        "maxWaitingList": 0,
-        "availability": "available",
-        "bookableFrom": "2026-12-25T05:30:00+00:00",
-        "bookableUntil": null
-      },
-      {
         "slotId": 1743152136,
         "classId": 1274093793,
         "className": "Trilactic",
@@ -1542,6 +1519,29 @@
         "capacity": 12,
         "booked": 0,
         "spotsLeft": 12,
+        "waitingList": 0,
+        "maxWaitingList": 0,
+        "availability": "available",
+        "bookableFrom": "2026-12-25T05:30:00+00:00",
+        "bookableUntil": null
+      },
+      {
+        "slotId": 1500183153,
+        "classId": 1274010757,
+        "className": "Vinyasa Flow Yoga",
+        "category": "Holistic",
+        "description": "Smooth as silk. Chill as you like. Vinyasa flow is your secret oasis of order amongst the chaos of modern life. Knock the frenzy down a few notches by channelling your energies into a dynamic flow that builds strength, improves flexibility and restores sanity one delicious breath at a time.",
+        "duration": 45,
+        "startDateTime": "2026-12-28T07:30:00+00:00",
+        "endDateTime": "2026-12-28T08:15:00+00:00",
+        "location": "Gymbox Westfield London",
+        "locationId": 1312530570,
+        "instructors": [
+          "Pippa"
+        ],
+        "capacity": 14,
+        "booked": 0,
+        "spotsLeft": 14,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -1572,29 +1572,6 @@
         "bookableUntil": null
       },
       {
-        "slotId": 1768794126,
-        "classId": 1274014894,
-        "className": "Pilates",
-        "category": "Holistic",
-        "description": "Build the strength to smash life, without the incredible bulk. This is all about control: precise movements that stretch and tone to improve your posture, increase your flexibility and reinforce your core. You know what they say. Hit the mat and you\u2019ll never go back.",
-        "duration": 45,
-        "startDateTime": "2026-12-28T12:00:00+00:00",
-        "endDateTime": "2026-12-28T12:45:00+00:00",
-        "location": "Gymbox Westfield London",
-        "locationId": 1312530570,
-        "instructors": [
-          "Laura"
-        ],
-        "capacity": 16,
-        "booked": 0,
-        "spotsLeft": 16,
-        "waitingList": 0,
-        "maxWaitingList": 0,
-        "availability": "available",
-        "bookableFrom": "2026-12-25T10:00:00+00:00",
-        "bookableUntil": null
-      },
-      {
         "slotId": 1745172115,
         "classId": 1274023129,
         "className": "Escalate",
@@ -1611,6 +1588,29 @@
         "capacity": 10,
         "booked": 0,
         "spotsLeft": 10,
+        "waitingList": 0,
+        "maxWaitingList": 0,
+        "availability": "available",
+        "bookableFrom": "2026-12-25T10:00:00+00:00",
+        "bookableUntil": null
+      },
+      {
+        "slotId": 1768794126,
+        "classId": 1274014894,
+        "className": "Pilates",
+        "category": "Holistic",
+        "description": "Build the strength to smash life, without the incredible bulk. This is all about control: precise movements that stretch and tone to improve your posture, increase your flexibility and reinforce your core. You know what they say. Hit the mat and you\u2019ll never go back.",
+        "duration": 45,
+        "startDateTime": "2026-12-28T12:00:00+00:00",
+        "endDateTime": "2026-12-28T12:45:00+00:00",
+        "location": "Gymbox Westfield London",
+        "locationId": 1312530570,
+        "instructors": [
+          "Laura"
+        ],
+        "capacity": 16,
+        "booked": 0,
+        "spotsLeft": 16,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -1733,29 +1733,6 @@
         "bookableUntil": null
       },
       {
-        "slotId": 1560041229,
-        "classId": 1367238570,
-        "className": "Pole Choreography",
-        "category": "Rhythm",
-        "description": "Spin! Drop! Turn! Swirl! Let your body become one with the chrome and, whatever happens, just keep flowing.",
-        "duration": 60,
-        "startDateTime": "2026-12-28T19:30:00+00:00",
-        "endDateTime": "2026-12-28T20:30:00+00:00",
-        "location": "Gymbox Westfield London",
-        "locationId": 1312530570,
-        "instructors": [
-          "Andi"
-        ],
-        "capacity": 14,
-        "booked": 0,
-        "spotsLeft": 14,
-        "waitingList": 0,
-        "maxWaitingList": 0,
-        "availability": "available",
-        "bookableFrom": "2026-12-25T17:30:00+00:00",
-        "bookableUntil": null
-      },
-      {
         "slotId": 1769126877,
         "classId": 1274093791,
         "className": "Hyrox",
@@ -1768,6 +1745,29 @@
         "locationId": 1312530570,
         "instructors": [
           "James"
+        ],
+        "capacity": 14,
+        "booked": 0,
+        "spotsLeft": 14,
+        "waitingList": 0,
+        "maxWaitingList": 0,
+        "availability": "available",
+        "bookableFrom": "2026-12-25T17:30:00+00:00",
+        "bookableUntil": null
+      },
+      {
+        "slotId": 1560041229,
+        "classId": 1367238570,
+        "className": "Pole Choreography",
+        "category": "Rhythm",
+        "description": "Spin! Drop! Turn! Swirl! Let your body become one with the chrome and, whatever happens, just keep flowing.",
+        "duration": 60,
+        "startDateTime": "2026-12-28T19:30:00+00:00",
+        "endDateTime": "2026-12-28T20:30:00+00:00",
+        "location": "Gymbox Westfield London",
+        "locationId": 1312530570,
+        "instructors": [
+          "Andi"
         ],
         "capacity": 14,
         "booked": 0,
@@ -2402,29 +2402,6 @@
         "bookableUntil": null
       },
       {
-        "slotId": 1676133422,
-        "classId": 1274103910,
-        "className": "Gassed",
-        "category": "Sweat",
-        "description": "Simple, savage and deceptively fast, A class where flat-out fatigue meets a high-energy high. With alternating quick-fire rounds of weighted strength, hardcore HIIT and low repetition, there\u2019s no time for your head to lose focus. This workout waits for no-one and will definitely leave you gassed.",
-        "duration": 45,
-        "startDateTime": "2026-12-29T19:30:00+00:00",
-        "endDateTime": "2026-12-29T20:15:00+00:00",
-        "location": "Gymbox Elephant and Castle",
-        "locationId": 1312517630,
-        "instructors": [
-          "Renato"
-        ],
-        "capacity": 18,
-        "booked": 0,
-        "spotsLeft": 18,
-        "waitingList": 0,
-        "maxWaitingList": 0,
-        "availability": "available",
-        "bookableFrom": "2026-12-26T17:30:00+00:00",
-        "bookableUntil": null
-      },
-      {
         "slotId": 1811447655,
         "classId": 1274007059,
         "className": "WOD Squad HVY",
@@ -2441,6 +2418,29 @@
         "capacity": 14,
         "booked": 0,
         "spotsLeft": 14,
+        "waitingList": 0,
+        "maxWaitingList": 0,
+        "availability": "available",
+        "bookableFrom": "2026-12-26T17:30:00+00:00",
+        "bookableUntil": null
+      },
+      {
+        "slotId": 1676133422,
+        "classId": 1274103910,
+        "className": "Gassed",
+        "category": "Sweat",
+        "description": "Simple, savage and deceptively fast, A class where flat-out fatigue meets a high-energy high. With alternating quick-fire rounds of weighted strength, hardcore HIIT and low repetition, there\u2019s no time for your head to lose focus. This workout waits for no-one and will definitely leave you gassed.",
+        "duration": 45,
+        "startDateTime": "2026-12-29T19:30:00+00:00",
+        "endDateTime": "2026-12-29T20:15:00+00:00",
+        "location": "Gymbox Elephant and Castle",
+        "locationId": 1312517630,
+        "instructors": [
+          "Renato"
+        ],
+        "capacity": 18,
+        "booked": 0,
+        "spotsLeft": 18,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -3922,29 +3922,6 @@
         "bookableUntil": null
       },
       {
-        "slotId": 1707622521,
-        "classId": 1274095203,
-        "className": "Bodycon",
-        "category": "Sweat",
-        "description": "Whether you\u2019re a slave to the rhythm or addicted to bass, this catchy little body conditioning class is guaranteed to get peak fitness pouring from every pore. This is bodyweight endurance to a beat, challenging your strength, sculpting your figure and making music pulse through every muscle. The floor is yours.",
-        "duration": 45,
-        "startDateTime": "2026-12-30T18:00:00+00:00",
-        "endDateTime": "2026-12-30T18:45:00+00:00",
-        "location": "Gymbox Ealing",
-        "locationId": 1312500380,
-        "instructors": [
-          "Remy"
-        ],
-        "capacity": 18,
-        "booked": 0,
-        "spotsLeft": 18,
-        "waitingList": 0,
-        "maxWaitingList": 0,
-        "availability": "available",
-        "bookableFrom": "2026-12-27T16:00:00+00:00",
-        "bookableUntil": null
-      },
-      {
         "slotId": 1707635465,
         "classId": 1274009324,
         "className": "Muay Thai",
@@ -3961,6 +3938,29 @@
         "capacity": 16,
         "booked": 0,
         "spotsLeft": 16,
+        "waitingList": 0,
+        "maxWaitingList": 0,
+        "availability": "available",
+        "bookableFrom": "2026-12-27T16:00:00+00:00",
+        "bookableUntil": null
+      },
+      {
+        "slotId": 1707622521,
+        "classId": 1274095203,
+        "className": "Bodycon",
+        "category": "Sweat",
+        "description": "Whether you\u2019re a slave to the rhythm or addicted to bass, this catchy little body conditioning class is guaranteed to get peak fitness pouring from every pore. This is bodyweight endurance to a beat, challenging your strength, sculpting your figure and making music pulse through every muscle. The floor is yours.",
+        "duration": 45,
+        "startDateTime": "2026-12-30T18:00:00+00:00",
+        "endDateTime": "2026-12-30T18:45:00+00:00",
+        "location": "Gymbox Ealing",
+        "locationId": 1312500380,
+        "instructors": [
+          "Remy"
+        ],
+        "capacity": 18,
+        "booked": 0,
+        "spotsLeft": 18,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -4034,29 +4034,6 @@
         "maxWaitingList": 0,
         "availability": "available",
         "bookableFrom": "2026-12-27T10:00:00+00:00",
-        "bookableUntil": null
-      },
-      {
-        "slotId": 1691327888,
-        "classId": 1531576680,
-        "className": "Invert Yourself",
-        "category": "Aerial",
-        "description": "It doesn\u2019t matter how experienced you are. This is where flexual deviants come to swing every which way and explore their every inversion. Release the tension. Discover your creative side. You know, there\u2019s a reason they call it playtime for adults. Please remove all jewellery beforehand.",
-        "duration": 60,
-        "startDateTime": "2026-12-30T13:00:00+00:00",
-        "endDateTime": "2026-12-30T14:00:00+00:00",
-        "location": "Gymbox Elephant and Castle",
-        "locationId": 1312517630,
-        "instructors": [
-          "Abbie"
-        ],
-        "capacity": 14,
-        "booked": 0,
-        "spotsLeft": 14,
-        "waitingList": 0,
-        "maxWaitingList": 0,
-        "availability": "available",
-        "bookableFrom": "2026-12-27T11:00:00+00:00",
         "bookableUntil": null
       },
       {
@@ -4313,29 +4290,6 @@
         "bookableUntil": null
       },
       {
-        "slotId": 1716640482,
-        "classId": 1274014899,
-        "className": "Reppin'",
-        "category": "Sweat",
-        "description": "When it comes to lifting, we don\u2019t all like it heavy and slow. If it\u2019s plenty of pumping and a cranked up tempo that gets you going, these low-weight loads provide all the sweaty, sculpting, rep-fuelled rough n' tumble you need. It\u2019s impossible to not look in the mirror and feel yourself after this.",
-        "duration": 45,
-        "startDateTime": "2026-12-30T12:00:00+00:00",
-        "endDateTime": "2026-12-30T12:45:00+00:00",
-        "location": "Gymbox Farringdon",
-        "locationId": 1312510090,
-        "instructors": [
-          "Michaela"
-        ],
-        "capacity": 22,
-        "booked": 0,
-        "spotsLeft": 22,
-        "waitingList": 0,
-        "maxWaitingList": 0,
-        "availability": "available",
-        "bookableFrom": "2026-12-27T10:00:00+00:00",
-        "bookableUntil": null
-      },
-      {
         "slotId": 1722799392,
         "classId": 1274014894,
         "className": "Pilates",
@@ -4375,6 +4329,29 @@
         "capacity": 16,
         "booked": 0,
         "spotsLeft": 16,
+        "waitingList": 0,
+        "maxWaitingList": 0,
+        "availability": "available",
+        "bookableFrom": "2026-12-27T10:00:00+00:00",
+        "bookableUntil": null
+      },
+      {
+        "slotId": 1716640482,
+        "classId": 1274014899,
+        "className": "Reppin'",
+        "category": "Sweat",
+        "description": "When it comes to lifting, we don\u2019t all like it heavy and slow. If it\u2019s plenty of pumping and a cranked up tempo that gets you going, these low-weight loads provide all the sweaty, sculpting, rep-fuelled rough n' tumble you need. It\u2019s impossible to not look in the mirror and feel yourself after this.",
+        "duration": 45,
+        "startDateTime": "2026-12-30T12:00:00+00:00",
+        "endDateTime": "2026-12-30T12:45:00+00:00",
+        "location": "Gymbox Farringdon",
+        "locationId": 1312510090,
+        "instructors": [
+          "Michaela"
+        ],
+        "capacity": 22,
+        "booked": 0,
+        "spotsLeft": 22,
         "waitingList": 0,
         "maxWaitingList": 0,
         "availability": "available",
@@ -5095,29 +5072,6 @@
         "bookableUntil": null
       },
       {
-        "slotId": 1444878692,
-        "classId": 1274093791,
-        "className": "Hyrox",
-        "category": "Sweat",
-        "description": "Engineered for endurance. Built for power. HYROX fuses functional strength with high-intensity cardio to push your limits every session. Whether you\u2019re fine-tuning for race day or throwing yourself into something new, expect serious graft, smart programming, and a session that demands everything you\u2019ve got.",
-        "duration": 45,
-        "startDateTime": "2026-12-30T07:30:00+00:00",
-        "endDateTime": "2026-12-30T08:15:00+00:00",
-        "location": "Gymbox Westfield London",
-        "locationId": 1312530570,
-        "instructors": [
-          "MARK"
-        ],
-        "capacity": 14,
-        "booked": 0,
-        "spotsLeft": 14,
-        "waitingList": 0,
-        "maxWaitingList": 0,
-        "availability": "available",
-        "bookableFrom": "2026-12-27T05:30:00+00:00",
-        "bookableUntil": null
-      },
-      {
         "slotId": 1421324538,
         "classId": 1274010757,
         "className": "Vinyasa Flow Yoga",
@@ -5130,6 +5084,29 @@
         "locationId": 1312530570,
         "instructors": [
           "Adriana"
+        ],
+        "capacity": 14,
+        "booked": 0,
+        "spotsLeft": 14,
+        "waitingList": 0,
+        "maxWaitingList": 0,
+        "availability": "available",
+        "bookableFrom": "2026-12-27T05:30:00+00:00",
+        "bookableUntil": null
+      },
+      {
+        "slotId": 1444878692,
+        "classId": 1274093791,
+        "className": "Hyrox",
+        "category": "Sweat",
+        "description": "Engineered for endurance. Built for power. HYROX fuses functional strength with high-intensity cardio to push your limits every session. Whether you\u2019re fine-tuning for race day or throwing yourself into something new, expect serious graft, smart programming, and a session that demands everything you\u2019ve got.",
+        "duration": 45,
+        "startDateTime": "2026-12-30T07:30:00+00:00",
+        "endDateTime": "2026-12-30T08:15:00+00:00",
+        "location": "Gymbox Westfield London",
+        "locationId": 1312530570,
+        "instructors": [
+          "MARK"
         ],
         "capacity": 14,
         "booked": 0,
